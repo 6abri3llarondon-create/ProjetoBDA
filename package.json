@@ -19,6 +19,8 @@
   },
   "homepage": "https://github.com/gabrielabranco-pixel/ProjetoBDA#readme",
   "dependencies": {
+    "dotenv": "^18.0.10",
+    "mongoose": "^9.13.2",
     "sequelize": "^6.37.8",
     "sqlite3": "^6.0.1"
   }
